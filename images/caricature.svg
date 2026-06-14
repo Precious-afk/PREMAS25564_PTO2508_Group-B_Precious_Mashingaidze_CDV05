@@ -1,0 +1,139 @@
+<svg viewBox="0 0 640 640" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="A friendly cartoon caricature of Precious — headwrap, braids and denim jacket — coding on a laptop">
+  <defs>
+    <linearGradient id="wrapG" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#b9bedd"/>
+      <stop offset="1" stop-color="#9aa1cc"/>
+    </linearGradient>
+    <linearGradient id="bgG" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0f1a14"/>
+      <stop offset="1" stop-color="#143020"/>
+    </linearGradient>
+  </defs>
+
+  <!-- background -->
+  <rect width="640" height="640" fill="url(#bgG)"/>
+  <circle cx="320" cy="330" r="250" fill="#16241c"/>
+
+  <!-- floating dev doodles -->
+  <text x="80" y="120" font-family="monospace" font-size="42" font-weight="bold" fill="#00e676" transform="rotate(-12 80 120)">{ }</text>
+  <text x="488" y="110" font-family="monospace" font-size="36" font-weight="bold" fill="#b06400" transform="rotate(10 500 110)">&lt;/&gt;</text>
+  <text x="58" y="560" font-family="monospace" font-size="30" font-weight="bold" fill="#b06400" transform="rotate(8 60 560)">=&gt;</text>
+  <!-- React-style atom -->
+  <g transform="translate(556 540)" stroke="#00e676" stroke-width="3" fill="none">
+    <circle r="4" fill="#00e676" stroke="none"/>
+    <ellipse rx="28" ry="11"/>
+    <ellipse rx="28" ry="11" transform="rotate(60)"/>
+    <ellipse rx="28" ry="11" transform="rotate(120)"/>
+  </g>
+  <!-- coffee cup -->
+  <g transform="translate(86 392)">
+    <path d="M4 26 Q 8 16 4 6 M 18 26 Q 22 16 18 6" stroke="#b06400" stroke-width="3" fill="none" stroke-linecap="round"/>
+    <rect x="-10" y="32" width="44" height="40" rx="8" fill="#ffffff" stroke="#e9efec" stroke-width="3"/>
+    <path d="M34 40 q 16 4 0 22" fill="none" stroke="#e9efec" stroke-width="3"/>
+  </g>
+  <!-- sparkles -->
+  <path d="M540 230 l4 12 12 4 -12 4 -4 12 -4 -12 -12 -4 12 -4 Z" fill="#b06400"/>
+  <path d="M96 260 l3 9 9 3 -9 3 -3 9 -3 -9 -9 -3 9 -3 Z" fill="#00e676"/>
+
+  <!-- braids behind shoulders -->
+  <g stroke="#3a2418" stroke-width="13" stroke-linecap="round" fill="none">
+    <path d="M225 240 Q 205 330 213 425"/>
+    <path d="M243 252 Q 228 340 238 438"/>
+    <path d="M415 240 Q 435 330 427 425"/>
+    <path d="M397 252 Q 412 340 402 438"/>
+  </g>
+  <g stroke="#5a3a26" stroke-width="4" stroke-linecap="round" opacity="0.8">
+    <path d="M218 300 l12 6 M210 350 l13 6 M412 300 l-12 6 M421 350 l-13 6"/>
+  </g>
+
+  <!-- body: rust turtleneck -->
+  <path d="M180 640 Q 184 480 320 472 Q 456 480 460 640 Z" fill="#9a4a2a"/>
+  <!-- turtleneck collar -->
+  <rect x="288" y="430" width="64" height="48" rx="18" fill="#9a4a2a"/>
+  <path d="M292 446 h56 M292 460 h56" stroke="#7e3a20" stroke-width="3"/>
+
+  <!-- denim jacket -->
+  <path d="M180 640 Q 182 500 270 478 L 282 640 Z" fill="#7c9cc4"/>
+  <path d="M460 640 Q 458 500 370 478 L 358 640 Z" fill="#7c9cc4"/>
+  <path d="M270 478 L 236 528 L 268 560 L 282 640" fill="none" stroke="#5f7ea6" stroke-width="4"/>
+  <path d="M370 478 L 404 528 L 372 560 L 358 640" fill="none" stroke="#5f7ea6" stroke-width="4"/>
+  <circle cx="262" cy="600" r="5" fill="#dce6f2"/>
+  <circle cx="378" cy="600" r="5" fill="#dce6f2"/>
+  <!-- stitching -->
+  <path d="M196 600 q 20 -60 64 -96" stroke="#dce6f2" stroke-width="2.5" stroke-dasharray="6 6" fill="none"/>
+  <path d="M444 600 q -20 -60 -64 -96" stroke="#dce6f2" stroke-width="2.5" stroke-dasharray="6 6" fill="none"/>
+
+  <!-- neck -->
+  <rect x="296" y="396" width="48" height="48" rx="20" fill="#a5683f"/>
+
+  <!-- face -->
+  <ellipse cx="320" cy="300" rx="106" ry="118" fill="#b0734a"/>
+  <!-- ears -->
+  <circle cx="212" cy="306" r="16" fill="#a5683f"/>
+  <circle cx="428" cy="306" r="16" fill="#a5683f"/>
+  <circle cx="212" cy="318" r="4" fill="#e6b94d"/>
+  <circle cx="428" cy="318" r="4" fill="#e6b94d"/>
+
+  <!-- headwrap -->
+  <path d="M206 282 Q 196 160 320 152 Q 444 160 434 282 Q 380 236 320 238 Q 260 236 206 282 Z" fill="url(#wrapG)"/>
+  <!-- wrap band -->
+  <path d="M208 270 Q 320 218 432 270 L 430 296 Q 320 246 210 296 Z" fill="#e9e2d2"/>
+  <!-- gold swirls on the band -->
+  <g stroke="#c08428" stroke-width="4" fill="none" stroke-linecap="round">
+    <path d="M236 274 q 14 -14 28 -2 q 12 10 26 -4"/>
+    <path d="M312 262 q 14 -10 28 2 q 12 12 28 0"/>
+    <path d="M388 272 q 10 -10 22 -2"/>
+  </g>
+  <circle cx="300" cy="270" r="4" fill="#2f4a3a"/>
+  <!-- wrap knot + tail -->
+  <path d="M414 218 q 38 -16 50 8 q -26 2 -34 20 q -10 -16 -16 -28 Z" fill="#9aa1cc"/>
+  <path d="M448 230 q 26 18 16 52 q -18 -10 -30 -34 Z" fill="#8b93c4"/>
+  <!-- wrap folds -->
+  <path d="M250 196 q 70 -28 140 0 M 232 226 q 88 -36 176 0" stroke="#8b93c4" stroke-width="4" fill="none" stroke-linecap="round"/>
+
+  <!-- eyebrows -->
+  <path d="M252 296 q 22 -12 44 -4" stroke="#3a2418" stroke-width="6" fill="none" stroke-linecap="round"/>
+  <path d="M344 292 q 22 -8 44 4" stroke="#3a2418" stroke-width="6" fill="none" stroke-linecap="round"/>
+
+  <!-- eyes (big and friendly) -->
+  <g>
+    <ellipse cx="276" cy="324" rx="19" ry="21" fill="#ffffff"/>
+    <circle cx="279" cy="328" r="11" fill="#241510"/>
+    <circle cx="283" cy="323" r="4" fill="#ffffff"/>
+    <path d="M256 312 q 20 -14 40 -2" stroke="#241510" stroke-width="4" fill="none" stroke-linecap="round"/>
+  </g>
+  <g>
+    <ellipse cx="364" cy="324" rx="19" ry="21" fill="#ffffff"/>
+    <circle cx="361" cy="328" r="11" fill="#241510"/>
+    <circle cx="365" cy="323" r="4" fill="#ffffff"/>
+    <path d="M344 310 q 20 -12 40 2" stroke="#241510" stroke-width="4" fill="none" stroke-linecap="round"/>
+  </g>
+
+  <!-- blush -->
+  <ellipse cx="246" cy="362" rx="14" ry="8" fill="#c97d52" opacity="0.55"/>
+  <ellipse cx="394" cy="362" rx="14" ry="8" fill="#c97d52" opacity="0.55"/>
+
+  <!-- nose + gold nose ring -->
+  <path d="M318 348 q -6 16 2 24 q 6 5 12 1" stroke="#8a5434" stroke-width="5" fill="none" stroke-linecap="round"/>
+  <circle cx="310" cy="374" r="6" fill="none" stroke="#e6b94d" stroke-width="3"/>
+
+  <!-- smile -->
+  <path d="M286 398 q 34 26 68 0" stroke="#5e3220" stroke-width="6" fill="none" stroke-linecap="round"/>
+  <path d="M306 408 q 14 8 28 0" stroke="#5e3220" stroke-width="4" fill="none" stroke-linecap="round" opacity="0.6"/>
+
+  <!-- laptop -->
+  <g>
+    <path d="M214 612 L 250 508 Q 252 500 260 500 L 404 500 Q 412 500 410 508 L 388 612 Z" fill="#16211e"/>
+    <path d="M232 596 L 262 516 L 396 516 L 378 596 Z" fill="#0d1513"/>
+    <!-- code on screen -->
+    <text x="284" y="546" font-family="monospace" font-size="17" fill="#00e676">&lt;precious /&gt;</text>
+    <rect x="282" y="558" width="60" height="7" rx="3.5" fill="#45524d"/>
+    <rect x="278" y="572" width="80" height="7" rx="3.5" fill="#b06400"/>
+    <!-- keyboard base -->
+    <path d="M186 640 L 214 612 L 388 612 L 400 640 Z" fill="#2a3733"/>
+  </g>
+
+  <!-- hands on laptop -->
+  <ellipse cx="244" cy="616" rx="20" ry="14" fill="#b0734a"/>
+  <ellipse cx="372" cy="616" rx="20" ry="14" fill="#b0734a"/>
+</svg>

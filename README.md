@@ -6,12 +6,12 @@ My personal portfolio website, built while studying software development at Code
 
 The site is not deployed live yet. To view it on your own machine:
 
-**Option 1 — open the file directly (easiest)**
+### Option 1 — open the file directly (easiest)
 
 1. Download or clone this folder.
 2. Double-click `index.html`, or right-click it → Open With → your browser.
 
-**Option 2 — run a local web server**
+### Option 2 — run a local web server
 
 From inside the project folder, run one of the following, then open the address it prints:
 
@@ -24,24 +24,28 @@ python3 -m http.server 8000
 npx serve .
 ```
 
-**Option 3 — VS Code Live Server**
+### Option 3 — VS Code Live Server
 
 If you use VS Code, install the "Live Server" extension, then right-click `index.html` and choose **Open with Live Server**. The page will reload automatically whenever you save a change.
 
 ## Project structure
 
-```
+```text
 portfolio/
-├── index.html   # page content and markup
-├── styles.css   # all styling and design tokens
-├── script.js    # reveal-on-scroll behaviour
-└── README.md    # this file
+├── index.html           # page content and markup
+├── styles.css           # all styling and design tokens
+├── script.js            # scroll reveal + photo flip-card behaviour
+├── images/
+│   ├── profile.jpg      # profile photo (hero)
+│   └── caricature.svg   # cartoon caricature shown when the photo is flipped
+└── README.md            # this file
 ```
 
 ## Features
 
-- **Design & UX** — sticky navigation with anchor links, a git-log inspired project timeline, visible keyboard focus styles, and `prefers-reduced-motion` support.
-- **Responsive** — fluid headings with `clamp()`, an auto-fit skills grid, and mobile adjustments below 560 px.
+- **Design & UX** — floating pill navigation with a gradient "Visit GitHub" button, a two-column hero with a circular profile photo, a git-log inspired project timeline, visible keyboard focus styles, and `prefers-reduced-motion` support.
+- **Fun touches** — hover over the profile photo and it flips to a hand-drawn SVG caricature (tap on mobile, Enter/Space on keyboard); project cards lift and tilt on hover, screenshots zoom subtly, and tech tags light up.
+- **Responsive** — the hero stacks to a single column on phones (photo first), fluid headings with `clamp()`, an auto-fit skills grid, and a tidied nav below 560 px.
 - **Project showcase** — three projects from my CodeSpace DJS series, each with a description, technology tags, a repository link and a screenshot:
   - [DJS01 — Podcast App (vanilla JavaScript)](https://github.com/Precious-afk/PREMAS25564_PTO2508_Group-B_Precious-Mashingaidze_DJS01)
   - [DJS02 — Podcast Preview Web Component](https://github.com/Precious-afk/PREMAS25564_PTO2508_Group-B_Precious-Mashingaidze_DJS02)

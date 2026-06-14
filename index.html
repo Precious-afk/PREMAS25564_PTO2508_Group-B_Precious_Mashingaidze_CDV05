@@ -1,0 +1,316 @@
+<!DOCTYPE html>
+<!--
+  Developer portfolio — Precious Mashingaidze
+  -------------------------------------------
+  Structure:
+    index.html  — page content and markup (this file)
+    styles.css  — all styling and design tokens
+    script.js   — scroll reveal + photo flip-card behaviour
+    images/     — profile photo and SVG caricature
+-->
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Precious Mashingaidze — Software Developer</title>
+
+<!-- ============ SEO meta tags ============ -->
+<meta name="description" content="Portfolio of Precious Mashingaidze, a software development student at CodeSpace in Cape Town. Projects, skills and contact details." />
+<meta name="keywords" content="software developer, web developer, portfolio, CodeSpace, JavaScript, HTML, CSS, Cape Town" />
+<meta name="author" content="Precious Mashingaidze" />
+<meta name="theme-color" content="#0a0f0d" />
+<!-- Update this once the site is deployed to its live URL -->
+<link rel="canonical" href="https://precious-afk.github.io/portfolio/" />
+<!-- Open Graph (link previews on social/chat apps) -->
+<meta property="og:type" content="website" />
+<meta property="og:title" content="Precious Mashingaidze — Software Developer" />
+<meta property="og:description" content="Software development student at CodeSpace, Cape Town. Selected projects, skills and contact details." />
+<meta property="og:url" content="https://precious-afk.github.io/portfolio/" />
+<!-- Twitter card -->
+<meta name="twitter:card" content="summary" />
+<meta name="twitter:title" content="Precious Mashingaidze — Software Developer" />
+<meta name="twitter:description" content="Software development student at CodeSpace, Cape Town. Selected projects, skills and contact details." />
+
+<!-- ============ Fonts ============ -->
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,600;12..96,800&family=Public+Sans:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+
+<!-- ============ Site styles ============ -->
+<link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+<!-- ============ Navigation ============ -->
+<nav>
+  <div class="nav-inner">
+    <a class="nav-name" href="#top">Precious <b>Mashingaidze</b></a>
+    <div class="nav-links">
+      <a href="#about">About</a>
+      <a href="#projects">Projects</a>
+      <a href="#skills">Skills</a>
+      <a href="#contact">Contact</a>
+      <a class="btn-git" href="https://github.com/Precious-afk" target="_blank" rel="noopener">Visit GitHub</a>
+    </div>
+  </div>
+</nav>
+
+<!-- ============ Hero ============ -->
+<header id="top" class="wrap hero">
+  <div class="hero-text">
+    <p class="prompt"><span class="dollar">$</span> whoami<span class="cursor" aria-hidden="true"></span></p>
+    <p class="hello">Hi, I'm 👋</p>
+    <h1>Precious Mashingaidze<br /><span class="accent">software developer.</span></h1>
+    <p class="lede">I'm studying software development at CodeSpace in Cape Town, where I build web applications with HTML, CSS and JavaScript. I enjoy turning a blank editor into something people can actually use — and learning something new with every project.</p>
+    <div class="hero-actions">
+      <a class="btn solid" href="#contact">Contact me</a>
+      <a class="btn outline" href="#projects">See my work</a>
+    </div>
+    <div class="hero-meta">
+      <span class="chip green">open to opportunities</span>
+      <span class="chip">student @ CodeSpace</span>
+      <span class="chip">Cape Town, ZA</span>
+    </div>
+  </div>
+
+  <!-- Photo flips to a cartoon caricature on hover (or keyboard focus) -->
+  <div class="hero-photo">
+    <div class="flip" tabindex="0" role="img" aria-label="Photo of Precious Mashingaidze. On hover, it flips to a cartoon caricature of her coding on a laptop.">
+      <div class="flip-inner">
+        <img class="front" src="images/profile.jpg" alt="" />
+        <img class="back" src="images/caricature.svg" alt="" />
+      </div>
+    </div>
+    <p class="flip-hint">psst — hover over me ✨</p>
+  </div>
+</header>
+
+<!-- ============ About ============ -->
+<section id="about" class="wrap reveal">
+  <p class="sec-label"></p>
+  <h2>About Me</h2>
+  <div class="about">
+    <p>I'm currently completing the <strong>software development programme at CodeSpace</strong>, where I've moved from my first lines of HTML to building complete, interactive web applications. Through the DJS project series I've built the same podcast app three ways — in <strong>vanilla JavaScript, as a reusable Web Component, and in React</strong> — learning how the same problem is solved at different levels of the stack.</p>
+    <p>I learn best by building. When a concept is new to me, I make something small with it, break it, and fix it until it makes sense. I'm now looking for opportunities to grow further through internships, junior roles or collaborative projects.</p>
+  </div>
+</section>
+
+<!-- ============ Projects ============ -->
+<section id="projects" class="wrap reveal">
+  <p class="sec-label"></p>
+  <h2>Selected work</h2>
+  <div class="log">
+
+    <!-- Project 1: DJS01 — Vanilla JS Podcast App -->
+    <article class="commit">
+      <div class="commit-head">
+        <span class="hash">DJS01</span>
+        <h3>Podcast App — vanilla JavaScript</h3>
+      </div>
+      <p>A responsive podcast browsing app built with plain JavaScript. The landing page shows preview cards with each show's cover image, title, seasons, genres and a human-readable "last updated" date. Clicking a preview opens a modal with the full description, genre tags and a season-by-season episode breakdown — all without leaving the page.</p>
+      <!-- Screenshot: podcast preview grid with detail modal -->
+      <div class="shot">
+        <svg viewBox="0 0 640 280" role="img" aria-label="Screenshot of the Podcast App showing a grid of show cards with a detail modal open">
+          <rect width="640" height="280" fill="#ffffff"/>
+          <rect width="640" height="34" fill="#f5f7f6"/>
+          <circle cx="20" cy="17" r="5" fill="#e0a8a0"/><circle cx="38" cy="17" r="5" fill="#e6cf9a"/><circle cx="56" cy="17" r="5" fill="#a8cdb8"/>
+          <rect x="80" y="8" width="300" height="18" rx="9" fill="#ffffff" stroke="#d7deda"/>
+          <text x="94" y="21" font-family="monospace" font-size="11" fill="#7e8f88">podcast-app — DJS01</text>
+          <!-- background grid of show cards -->
+          <g opacity="0.45">
+            <rect x="24" y="50" width="136" height="100" rx="8" fill="#f5f7f6" stroke="#d7deda"/>
+            <rect x="36" y="62" width="44" height="44" rx="6" fill="#1f7a4d"/>
+            <rect x="36" y="116" width="100" height="8" rx="4" fill="#c4cdc8"/>
+            <rect x="176" y="50" width="136" height="100" rx="8" fill="#f5f7f6" stroke="#d7deda"/>
+            <rect x="188" y="62" width="44" height="44" rx="6" fill="#b06400"/>
+            <rect x="188" y="116" width="100" height="8" rx="4" fill="#c4cdc8"/>
+            <rect x="24" y="162" width="136" height="100" rx="8" fill="#f5f7f6" stroke="#d7deda"/>
+            <rect x="36" y="174" width="44" height="44" rx="6" fill="#45524d"/>
+            <rect x="36" y="228" width="100" height="8" rx="4" fill="#c4cdc8"/>
+            <rect x="176" y="162" width="136" height="100" rx="8" fill="#f5f7f6" stroke="#d7deda"/>
+            <rect x="188" y="174" width="44" height="44" rx="6" fill="#5fc28f"/>
+            <rect x="188" y="228" width="100" height="8" rx="4" fill="#c4cdc8"/>
+          </g>
+          <!-- detail modal on top -->
+          <rect x="330" y="54" width="286" height="210" rx="10" fill="#ffffff" stroke="#16211e"/>
+          <rect x="348" y="72" width="60" height="60" rx="8" fill="#1f7a4d"/>
+          <path d="M370 92 L 386 102 L 370 112 Z" fill="#ffffff"/>
+          <text x="420" y="92" font-family="sans-serif" font-size="15" font-weight="700" fill="#16211e">Tech Talk Daily</text>
+          <text x="420" y="112" font-family="monospace" font-size="10" fill="#1f7a4d">TECHNOLOGY · UPDATED 2 DAYS AGO</text>
+          <text x="592" y="78" font-family="sans-serif" font-size="14" fill="#45524d">✕</text>
+          <rect x="348" y="148" width="250" height="7" rx="3.5" fill="#e3e8e5"/>
+          <rect x="348" y="162" width="220" height="7" rx="3.5" fill="#e3e8e5"/>
+          <line x1="348" y1="186" x2="598" y2="186" stroke="#d7deda"/>
+          <text x="348" y="208" font-family="sans-serif" font-size="12" fill="#45524d">Season 1</text>
+          <text x="540" y="208" font-family="monospace" font-size="11" fill="#7e8f88">10 eps</text>
+          <text x="348" y="232" font-family="sans-serif" font-size="12" fill="#45524d">Season 2</text>
+          <text x="540" y="232" font-family="monospace" font-size="11" fill="#7e8f88">12 eps</text>
+        </svg>
+      </div>
+      <div class="commit-foot">
+        <span class="tag">JavaScript</span><span class="tag">HTML</span><span class="tag">CSS</span><span class="tag">modal UI</span>
+        <a href="https://github.com/Precious-afk/PREMAS25564_PTO2508_Group-B_Precious-Mashingaidze_DJS01" target="_blank" rel="noopener" aria-label="View the DJS01 Podcast App repository on GitHub">view repo →</a>
+      </div>
+    </article>
+
+    <!-- Project 2: DJS02 — Podcast Preview Web Component -->
+    <article class="commit">
+      <div class="commit-head">
+        <span class="hash">DJS02</span>
+        <h3>Podcast Preview — reusable Web Component</h3>
+      </div>
+      <p>A custom HTML element built to the Web Component standard with <code>customElements.define()</code>. The stateless component receives podcast data through attributes, encapsulates its styling with Shadow DOM so nothing leaks into the page, and fires a custom event on click so the parent app can open the show's details.</p>
+      <!-- Screenshot: web component card with code snippet -->
+      <div class="shot">
+        <svg viewBox="0 0 640 250" role="img" aria-label="Screenshot showing the podcast-preview web component rendered next to the HTML tag that creates it">
+          <rect width="640" height="250" fill="#ffffff"/>
+          <rect width="640" height="34" fill="#f5f7f6"/>
+          <circle cx="20" cy="17" r="5" fill="#e0a8a0"/><circle cx="38" cy="17" r="5" fill="#e6cf9a"/><circle cx="56" cy="17" r="5" fill="#a8cdb8"/>
+          <rect x="80" y="8" width="300" height="18" rx="9" fill="#ffffff" stroke="#d7deda"/>
+          <text x="94" y="21" font-family="monospace" font-size="11" fill="#7e8f88">podcast-preview — DJS02</text>
+          <!-- code panel -->
+          <rect x="24" y="54" width="330" height="172" rx="10" fill="#16211e"/>
+          <text x="44" y="92" font-family="monospace" font-size="12" fill="#5fc28f">&lt;podcast-preview</text>
+          <text x="64" y="116" font-family="monospace" font-size="12" fill="#cfe7da">title=<tspan fill="#ffd28a">"Tech Talk Daily"</tspan></text>
+          <text x="64" y="140" font-family="monospace" font-size="12" fill="#cfe7da">seasons=<tspan fill="#ffd28a">"4"</tspan> genres=<tspan fill="#ffd28a">"1,3"</tspan></text>
+          <text x="64" y="164" font-family="monospace" font-size="12" fill="#cfe7da">updated=<tspan fill="#ffd28a">"2025-05-23"</tspan>&gt;</text>
+          <text x="44" y="188" font-family="monospace" font-size="12" fill="#5fc28f">&lt;/podcast-preview&gt;</text>
+          <!-- arrow -->
+          <text x="372" y="146" font-family="monospace" font-size="18" fill="#45524d">→</text>
+          <!-- rendered component -->
+          <rect x="404" y="64" width="212" height="152" rx="10" fill="#f5f7f6" stroke="#1f7a4d" stroke-width="2"/>
+          <rect x="422" y="80" width="52" height="52" rx="8" fill="#1f7a4d"/>
+          <text x="486" y="98" font-family="sans-serif" font-size="13" font-weight="700" fill="#16211e">Tech Talk Daily</text>
+          <text x="486" y="118" font-family="monospace" font-size="10" fill="#45524d">4 seasons</text>
+          <rect x="422" y="148" width="74" height="20" rx="10" fill="#e3efe8"/>
+          <text x="434" y="162" font-family="monospace" font-size="10" fill="#1f7a4d">Tech</text>
+          <rect x="504" y="148" width="74" height="20" rx="10" fill="#e3efe8"/>
+          <text x="514" y="162" font-family="monospace" font-size="10" fill="#1f7a4d">Business</text>
+          <text x="422" y="198" font-family="monospace" font-size="10" fill="#7e8f88">updated 2 days ago</text>
+        </svg>
+      </div>
+      <div class="commit-foot">
+        <span class="tag">Web Components</span><span class="tag">Shadow DOM</span><span class="tag">custom events</span><span class="tag">JavaScript</span>
+        <a href="https://github.com/Precious-afk/PREMAS25564_PTO2508_Group-B_Precious-Mashingaidze_DJS02" target="_blank" rel="noopener" aria-label="View the DJS02 Web Component repository on GitHub">view repo →</a>
+      </div>
+    </article>
+
+    <!-- Project 3: DJS03 — React Podcast Landing Page -->
+    <article class="commit">
+      <div class="commit-head">
+        <span class="hash">DJS03</span>
+        <h3>Podcast Landing Page — React</h3>
+      </div>
+      <p>The podcast app's landing page rebuilt in React. It fetches live data from the podcast API on load, shows a loading state, handles errors and empty results with clear messages, and renders a responsive grid of reusable preview components — each with cover image, title, seasons, genres and a formatted "last updated" date.</p>
+      <!-- Screenshot: React responsive grid with loading state -->
+      <div class="shot">
+        <svg viewBox="0 0 640 250" role="img" aria-label="Screenshot of the React landing page showing a responsive grid of podcast cards">
+          <rect width="640" height="250" fill="#ffffff"/>
+          <rect width="640" height="34" fill="#f5f7f6"/>
+          <circle cx="20" cy="17" r="5" fill="#e0a8a0"/><circle cx="38" cy="17" r="5" fill="#e6cf9a"/><circle cx="56" cy="17" r="5" fill="#a8cdb8"/>
+          <rect x="80" y="8" width="300" height="18" rx="9" fill="#ffffff" stroke="#d7deda"/>
+          <text x="94" y="21" font-family="monospace" font-size="11" fill="#7e8f88">react-podcast-landing — DJS03</text>
+          <text x="24" y="66" font-family="sans-serif" font-size="17" font-weight="700" fill="#16211e">Discover podcasts</text>
+          <text x="500" y="66" font-family="monospace" font-size="11" fill="#1f7a4d">54 shows loaded ✓</text>
+          <!-- responsive grid of cards -->
+          <g>
+            <rect x="24" y="84" width="142" height="142" rx="10" fill="#f5f7f6" stroke="#d7deda"/>
+            <rect x="38" y="98" width="50" height="50" rx="8" fill="#1f7a4d"/>
+            <text x="38" y="172" font-family="sans-serif" font-size="11" font-weight="600" fill="#16211e">Tech Talk Daily</text>
+            <text x="38" y="190" font-family="monospace" font-size="9" fill="#7e8f88">4 seasons · 2 days ago</text>
+            <rect x="38" y="200" width="48" height="16" rx="8" fill="#e3efe8"/>
+            <text x="46" y="212" font-family="monospace" font-size="8.5" fill="#1f7a4d">Tech</text>
+          </g>
+          <g>
+            <rect x="180" y="84" width="142" height="142" rx="10" fill="#f5f7f6" stroke="#d7deda"/>
+            <rect x="194" y="98" width="50" height="50" rx="8" fill="#b06400"/>
+            <text x="194" y="172" font-family="sans-serif" font-size="11" font-weight="600" fill="#16211e">History Hour</text>
+            <text x="194" y="190" font-family="monospace" font-size="9" fill="#7e8f88">7 seasons · 1 week ago</text>
+            <rect x="194" y="200" width="56" height="16" rx="8" fill="#e3efe8"/>
+            <text x="202" y="212" font-family="monospace" font-size="8.5" fill="#1f7a4d">History</text>
+          </g>
+          <g>
+            <rect x="336" y="84" width="142" height="142" rx="10" fill="#f5f7f6" stroke="#d7deda"/>
+            <rect x="350" y="98" width="50" height="50" rx="8" fill="#45524d"/>
+            <text x="350" y="172" font-family="sans-serif" font-size="11" font-weight="600" fill="#16211e">True Crime SA</text>
+            <text x="350" y="190" font-family="monospace" font-size="9" fill="#7e8f88">3 seasons · 3 days ago</text>
+            <rect x="350" y="200" width="48" height="16" rx="8" fill="#e3efe8"/>
+            <text x="358" y="212" font-family="monospace" font-size="8.5" fill="#1f7a4d">Crime</text>
+          </g>
+          <g>
+            <rect x="492" y="84" width="124" height="142" rx="10" fill="#f5f7f6" stroke="#d7deda"/>
+            <rect x="506" y="98" width="50" height="50" rx="8" fill="#5fc28f"/>
+            <text x="506" y="172" font-family="sans-serif" font-size="11" font-weight="600" fill="#16211e">Comedy Club</text>
+            <text x="506" y="190" font-family="monospace" font-size="9" fill="#7e8f88">5 seasons</text>
+            <rect x="506" y="200" width="56" height="16" rx="8" fill="#e3efe8"/>
+            <text x="513" y="212" font-family="monospace" font-size="8.5" fill="#1f7a4d">Comedy</text>
+          </g>
+        </svg>
+      </div>
+      <div class="commit-foot">
+        <span class="tag">React</span><span class="tag">REST API</span><span class="tag">props & components</span><span class="tag">CSS Grid</span>
+        <a href="https://github.com/Precious-afk/PREMAS25564_PTO2508_Group-B_Precious-Mashingaidze_DJS03" target="_blank" rel="noopener" aria-label="View the DJS03 React landing page repository on GitHub">view repo →</a>
+      </div>
+    </article>
+
+  </div>
+</section>
+
+<!-- ============ Skills ============ -->
+<section id="skills" class="wrap reveal">
+  <p class="sec-label"></p>
+  <h2>What I work with</h2>
+  <div class="skills-grid">
+    <div class="skill-card">
+      <h3>"languages"</h3>
+      <ul>
+        <li>HTML5</li>
+        <li>CSS3 & responsive design</li>
+        <li>JavaScript (ES6+)</li>
+      </ul>
+    </div>
+    <div class="skill-card">
+      <h3>"building with"</h3>
+      <ul>
+        <li>React (components & props)</li>
+        <li>Web Components & Shadow DOM</li>
+        <li>REST APIs & fetch</li>
+        <li>DOM manipulation</li>
+      </ul>
+    </div>
+    <div class="skill-card">
+      <h3>"tools"</h3>
+      <ul>
+        <li>Git & GitHub</li>
+        <li>VS Code</li>
+        <li>Netlify deployment</li>
+        <li>Chrome DevTools</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<!-- ============ Contact ============ -->
+<section id="contact" class="wrap reveal">
+  <p class="sec-label"></p>
+  <h2>Get in touch</h2>
+  <div class="contact-card" role="group" aria-label="Contact details">
+    <div><span class="comment"># email, call or WhatsApp — happy to chat</span></div>
+    <div><span class="dollar">$</span> <span class="cmd">mail</span> <a href="mailto:nicodemusprecious5@gmail.com">nicodemusprecious5@gmail.com</a></div>
+    <div><span class="dollar">$</span> <span class="cmd">call</span> <a href="tel:+27748852025">074 885 2025</a></div>
+    <div><span class="dollar">$</span> <span class="cmd">whatsapp</span> <a href="https://wa.me/27647340551" target="_blank" rel="noopener">064 734 0551</a></div>
+    <div><span class="dollar">$</span> <span class="cmd">open</span> <a href="https://github.com/Precious-afk" target="_blank" rel="noopener">github.com/Precious-afk</a></div>
+  </div>
+</section>
+
+<!-- ============ Footer ============ -->
+<footer class="wrap">
+  <span>© 2026 Precious Mashingaidze</span>
+  <span>built with HTML, CSS & JavaScript</span>
+</footer>
+
+<!-- ============ Site behaviour ============ -->
+<script src="script.js"></script>
+
+</body>
+</html>
